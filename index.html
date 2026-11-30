@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Установка приложения</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #f2f2f7;
+            font-family: -apple-system, sans-serif;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #007aff;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 600;
+            padding: 18px 42px;
+            border-radius: 14px;
+        }
+
+        .note {
+            margin-top: 15px;
+            color: #8e8e93;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <a class="btn"
+       href="itms-services://?action=download-manifest&url=https://ВАШ_ЛОГИН.github.io/app/manifest.plist">
+        Установить
+    </a>
+
+    <div class="note">
+        Открывайте страницу в Safari на iPhone
+    </div>
+</body>
+</html>
